@@ -2,6 +2,8 @@
 
 面向 DeepSeek Harness（DSH）的非官方社区插件索引。
 
+在 DSH 的「插件 → 发现 → 添加索引源」添加 [JSON 索引地址](https://raw.githubusercontent.com/linhay-dsh-community/.github/refs/heads/main/index.json)。未看到「发现」时，先启用「实验性插件 → 自定义插件索引」。
+
 | 插件 | 用途 |
 | --- | --- |
 | [生图 · dsh-image-gen](https://github.com/linhay-dsh-community/dsh-image-gen) | 用 OpenAI GPT Image 或 Grok Imagine 在 DSH 会话中生成、编辑和预览图片。 |

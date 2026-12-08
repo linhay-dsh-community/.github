@@ -1,0 +1,100 @@
+{
+  "format": 1,
+  "title": "linhay-dsh-community",
+  "description": {
+    "en": "Unofficial DeepSeek Harness community plugins.",
+    "zh": "DeepSeek Harness 非官方社区插件。"
+  },
+  "plugins": [
+    {
+      "name": "@linhey/dsh-image-gen",
+      "title": {
+        "en": "Image generation",
+        "zh": "生图"
+      },
+      "description": {
+        "en": "Generate and edit images with OpenAI GPT Image or Grok Imagine. Results appear in chat and are saved in the workspace.",
+        "zh": "使用 OpenAI GPT Image 或 Grok Imagine 生成和编辑图片，在对话中预览，结果保存到工作区。"
+      },
+      "icon": "https://raw.githubusercontent.com/linhay-dsh-community/dsh-image-gen/6f60752247d73a6b45ba40bb2f48650bc38e69a4/icon.svg",
+      "author": "linhay-dsh-community",
+      "homepage": "https://github.com/linhay-dsh-community/dsh-image-gen/releases/tag/v0.2.2",
+      "repository": {
+        "url": "https://github.com/linhay-dsh-community/dsh-image-gen"
+      },
+      "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1796658739,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/linhay-dsh-community/dsh-image-gen",
+            "commit": "6f60752247d73a6b45ba40bb2f48650bc38e69a4"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.5 || ^0.2.3-alpha.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@linhey/dsh-codex-session-reference",
+      "title": {
+        "en": "Codex references",
+        "zh": "引用 Codex 对话"
+      },
+      "description": {
+        "en": "Cite a local Codex conversation in the current chat without importing it.",
+        "zh": "在当前对话里直接引用本机 Codex 会话，不把它导入成新的 DSH 会话。"
+      },
+      "icon": "https://raw.githubusercontent.com/linhay-dsh-community/dsh-codex-session-reference/4da59995e60f4eb9fdb77b919a000533f6d7610c/icon.svg",
+      "author": "linhay-dsh-community",
+      "homepage": "https://github.com/linhay-dsh-community/dsh-codex-session-reference/releases/tag/v0.1.0",
+      "repository": {
+        "url": "https://github.com/linhay-dsh-community/dsh-codex-session-reference"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796658748,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/linhay-dsh-community/dsh-codex-session-reference",
+            "commit": "4da59995e60f4eb9fdb77b919a000533f6d7610c"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@linhey/dsh-pstack",
+      "title": {
+        "en": "pstack",
+        "zh": "pstack"
+      },
+      "description": {
+        "en": "Run a pstack workflow with /poteto-mode in the current DeepSeek Harness session.",
+        "zh": "用 /poteto-mode 启动 pstack 工作流，按任务选择流程并核对结果。"
+      },
+      "icon": "https://raw.githubusercontent.com/linhay-dsh-community/dsh-pstack/97ba296e13bbdb4dfc5fc61491fcb5debde723b0/icon.svg",
+      "author": "linhay-dsh-community",
+      "homepage": "https://github.com/linhay-dsh-community/dsh-pstack/releases/tag/v0.2.3",
+      "repository": {
+        "url": "https://github.com/linhay-dsh-community/dsh-pstack"
+      },
+      "versions": [
+        {
+          "version": "0.2.3",
+          "publishTimestamp": 1796658757,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/linhay-dsh-community/dsh-pstack",
+            "commit": "97ba296e13bbdb4dfc5fc61491fcb5debde723b0"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.5 || ^0.2.3-alpha.2"
+          }
+        }
+      ]
+    }
+  ]
+}
