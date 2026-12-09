@@ -12,13 +12,16 @@
 
 安装方式、宿主兼容性和反馈入口见各插件仓库。本组织与 DeepSeek 官方无关。
 
-## 上游项目（直接从 Git 安装）
+## 上游项目（直接从官方来源安装）
 
-在 DSH「发现」选中本索引，即可从各自上游的固定提交安装。本组织不镜像源码、不重发安装包。首次 Git 安装可能需要下载完整仓库归档，即使插件位于子目录。
+在 DSH「发现」选中本索引，即可从上游 Git 的固定提交或 npm 的固定版本安装。本组织不镜像源码、不重发安装包。首次 Git 安装可能需要下载完整仓库归档，即使插件位于子目录。
 
 | 项目 | 索引版本 | 上游入口 |
 | --- | --- | --- |
 | [HarmonyOS NEXT 技能包](https://github.com/linhay/harmony-next.skills) | `1.3.47` | [官方发布](https://github.com/linhay/harmony-next.skills/releases/tag/v1.3.47)；安装仓库根目录的 DSH 组合包。 |
 | [TritonKit](https://github.com/NeptuneKit/TritonKit) | `0.1.4`（上游预览） | [DSH 插件预发布](https://github.com/NeptuneKit/TritonKit/releases/tag/dsh-tritonkit-host-v0.1.4)；安装 `DSH/`，需另装 macOS `triton` CLI。 |
+| [输入框预测](https://github.com/Amir-Bazylkhanov/dsh-composer-prediction) | `0.7.8` | [上游 npm 包](https://www.npmjs.com/package/dsh-composer-prediction/v/0.7.8)；Tab 只填入草稿，Esc 忽略。 |
+
+**输入框预测的数据说明：**启用插件后预测默认开启，默认使用最近不超过 10 条、合计不超过 6,000 字符的对话文本。正常情况下请求发往插件指定的模型或 DSH 部署默认模型；无法选择 DSH 路由且有可用凭据时，插件可回退到其配置的 HTTP 端点。无需预测时，可在「设置 → 预测」关闭。
 
 版本、兼容性及后续维护见 [Issue #1](https://github.com/linhay-dsh-community/.github/issues/1)。

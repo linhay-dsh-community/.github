@@ -153,6 +153,35 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-composer-prediction",
+      "title": {
+        "en": "Composer predictions",
+        "zh": "输入框预测"
+      },
+      "description": {
+        "en": "Suggests the next message after an assistant turn. Tab inserts a draft without sending it; Esc dismisses. Enabled by default when the plugin is enabled; it sends recent conversation text to the selected model service. Turn off under Settings → Predictions.",
+        "zh": "助手回合结束后预测下一条消息。Tab 只填入草稿、不发送；Esc 忽略。插件启用后预测默认开启，会将近期对话文本发给所选模型服务；可在设置 → 预测关闭。"
+      },
+      "author": "Amir Bazylkhanov",
+      "homepage": "https://www.npmjs.com/package/dsh-composer-prediction/v/0.7.8",
+      "repository": {
+        "url": "https://github.com/Amir-Bazylkhanov/dsh-composer-prediction"
+      },
+      "versions": [
+        {
+          "version": "0.7.8",
+          "publishTimestamp": 1792670302,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+          }
+        }
+      ]
     }
   ]
 }
