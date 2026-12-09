@@ -95,6 +95,64 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-harmony-next",
+      "title": {
+        "en": "HarmonyOS NEXT skills",
+        "zh": "HarmonyOS NEXT 技能包"
+      },
+      "description": {
+        "en": "Adds the /harmony-next skill and bundled offline references. Verified on DSH 0.2.2-rc.5.",
+        "zh": "提供 /harmony-next 技能和随包离线参考资料，已在 DSH 0.2.2-rc.5 验证。"
+      },
+      "icon": "https://raw.githubusercontent.com/linhay/harmony-next.skills/e0fa56f9056dc7d6bc303ca8d753323985086979/icon.svg",
+      "author": "linhay",
+      "homepage": "https://github.com/linhay/harmony-next.skills/releases/tag/v1.3.47",
+      "repository": {
+        "url": "https://github.com/linhay/harmony-next.skills"
+      },
+      "versions": [
+        {
+          "version": "1.3.47",
+          "publishTimestamp": 1796787464,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/linhay/harmony-next.skills",
+            "commit": "e0fa56f9056dc7d6bc303ca8d753323985086979"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@neptunekit/dsh-tritonkit-host",
+      "title": {
+        "en": "TritonKit (upstream preview)",
+        "zh": "TritonKit（上游预览）"
+      },
+      "description": {
+        "en": "Uses an existing macOS triton CLI. Requires Node.js 22 or newer and DSH Full access for tool calls. Verified with DSH 0.2.2-rc.5 and triton 0.2.48.",
+        "zh": "复用本机 macOS triton CLI。需要 Node.js 22 或更新版本；调用工具需 DSH Full access。已验 DSH 0.2.2-rc.5 与 triton 0.2.48。"
+      },
+      "icon": "https://raw.githubusercontent.com/NeptuneKit/TritonKit/e36b87dc67fe05452b9a33862b27db39ce856324/DSH/icon.svg",
+      "author": "NeptuneKit",
+      "homepage": "https://github.com/NeptuneKit/TritonKit/releases/tag/dsh-tritonkit-host-v0.1.4",
+      "repository": {
+        "url": "https://github.com/NeptuneKit/TritonKit",
+        "directory": "DSH"
+      },
+      "versions": [
+        {
+          "version": "0.1.4",
+          "publishTimestamp": 1795165637,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/NeptuneKit/TritonKit",
+            "commit": "e36b87dc67fe05452b9a33862b27db39ce856324",
+            "path": "DSH"
+          }
+        }
+      ]
     }
   ]
 }

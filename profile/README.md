@@ -12,13 +12,13 @@
 
 安装方式、宿主兼容性和反馈入口见各插件仓库。本组织与 DeepSeek 官方无关。
 
-## 上游项目（仅链接）
+## 上游项目（直接从 Git 安装）
 
-这两项由各自的上游仓库维护。本索引不镜像源码、不重发安装包，也不把它们添加为 DSH「发现」中的可安装条目。
+在 DSH「发现」选中本索引，即可从各自上游的固定提交安装。本组织不镜像源码、不重发安装包。首次 Git 安装可能需要下载完整仓库归档，即使插件位于子目录。
 
-| 项目 | 上游入口 |
-| --- | --- |
-| [HarmonyOS NEXT 技能包](https://github.com/linhay/harmony-next.skills) | [技能发布与下载](https://github.com/linhay/harmony-next.skills/releases/latest) |
-| [TritonKit](https://github.com/NeptuneKit/TritonKit) | [DSH 插件预发布](https://github.com/NeptuneKit/TritonKit/releases/tag/dsh-tritonkit-host-v0.1.4) |
+| 项目 | 索引版本 | 上游入口 |
+| --- | --- | --- |
+| [HarmonyOS NEXT 技能包](https://github.com/linhay/harmony-next.skills) | `1.3.47` | [官方发布](https://github.com/linhay/harmony-next.skills/releases/tag/v1.3.47)；安装仓库根目录的 DSH 组合包。 |
+| [TritonKit](https://github.com/NeptuneKit/TritonKit) | `0.1.4`（上游预览） | [DSH 插件预发布](https://github.com/NeptuneKit/TritonKit/releases/tag/dsh-tritonkit-host-v0.1.4)；安装 `DSH/`，需另装 macOS `triton` CLI。 |
 
-版本、兼容性及后续收录进度见 [Issue #1](https://github.com/linhay-dsh-community/.github/issues/1)。
+版本、兼容性及后续维护见 [Issue #1](https://github.com/linhay-dsh-community/.github/issues/1)。
