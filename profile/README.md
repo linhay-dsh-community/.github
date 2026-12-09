@@ -11,3 +11,14 @@
 | [pstack for DSH · dsh-pstack](https://github.com/linhay-dsh-community/dsh-pstack) | Cursor pstack 的 DSH 移植版，用 `/poteto-mode` 启动工作流。 |
 
 安装方式、宿主兼容性和反馈入口见各插件仓库。本组织与 DeepSeek 官方无关。
+
+## 上游项目（仅链接）
+
+这两项由各自的上游仓库维护。本索引不镜像源码、不重发安装包，也不把它们添加为 DSH「发现」中的可安装条目。
+
+| 项目 | 上游入口 |
+| --- | --- |
+| [HarmonyOS NEXT 技能包](https://github.com/linhay/harmony-next.skills) | [技能发布与下载](https://github.com/linhay/harmony-next.skills/releases/latest) |
+| [TritonKit](https://github.com/NeptuneKit/TritonKit) | [DSH 插件预发布](https://github.com/NeptuneKit/TritonKit/releases/tag/dsh-tritonkit-host-v0.1.4) |
+
+版本、兼容性及后续收录进度见 [Issue #1](https://github.com/linhay-dsh-community/.github/issues/1)。
