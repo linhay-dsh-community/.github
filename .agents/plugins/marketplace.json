@@ -1,0 +1,21 @@
+{
+  "name": "linhay-dsh-community",
+  "interface": {
+    "displayName": "Linhay DSH Community"
+  },
+  "plugins": [
+    {
+      "name": "codex-dubias",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/linhay-dsh-community/codex-dubias",
+        "sha": "176dfd49d1ea7b6883ab79377f36352e6cdd5c40"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

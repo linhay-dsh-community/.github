@@ -4,6 +4,17 @@
 
 本仓库维护一份可由 DSH「发现」直接读取的 [index.json](index.json)。插件源码在各项目自己的仓库；本组织不镜像上游源码，安装来源固定在索引的版本记录中。
 
+## 在 Codex 中使用
+
+同一仓库也提供 Codex 原生 marketplace。Codex CLI 会从 `.agents/plugins/marketplace.json` 读取它，并按固定提交安装插件。
+
+```sh
+codex plugin marketplace add linhay-dsh-community/.github
+codex plugin add codex-dubias@linhay-dsh-community
+```
+
+当前登记的 Codex 插件是 [codex-dubias](https://github.com/linhay-dsh-community/codex-dubias)，用于在 Codex 中运行 Dubias 数字指纹评分和 API 检测。
+
 ## 在 DSH 中使用
 
 在「插件 → 发现 → 添加索引源」填入：
