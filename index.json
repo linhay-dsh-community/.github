@@ -182,6 +182,37 @@
           }
         }
       ]
+    },
+    {
+      "name": "@linhey/dsh-dubias",
+      "title": {
+        "en": "Dubias model detector",
+        "zh": "Dubias 降智检测"
+      },
+      "description": {
+        "en": "Score pasted numeric replies or check an API channel against Dubias language-model fingerprints. Rankings are closed-set evidence, not proof of identity.",
+        "zh": "用 Dubias 数字指纹分析已有回答，或检测一个 API 渠道可能接入的模型。结果只是在参考库内的候选排序，不是身份证明。"
+      },
+      "icon": "https://raw.githubusercontent.com/linhay-dsh-community/dsh-dubias/b2acf40846d0e3f32b809836fa0837b4e2a265c5/icon.svg",
+      "author": "linhay-dsh-community",
+      "homepage": "https://github.com/linhay-dsh-community/dsh-dubias#readme",
+      "repository": {
+        "url": "https://github.com/linhay-dsh-community/dsh-dubias"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797571101,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/linhay-dsh-community/dsh-dubias",
+            "commit": "b2acf40846d0e3f32b809836fa0837b4e2a265c5"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.3"
+          }
+        }
+      ]
     }
   ]
 }
