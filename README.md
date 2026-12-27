@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/linhay-dsh-community/.github/refs/heads/main/i
 
 | 插件 | 用途 | 版本 |
 | --- | --- | --- |
-| [Codex Agent 模型适配 · dsh-codex-agent](https://github.com/linhay-dsh-community/dsh-codex-agent) | 把本机 Codex CLI（`codex app-server`）接入 DSH 作为标准 `LlmAdapter`，可选真实 Codex 模型与推理强度；需本机已安装 Codex CLI。 | `0.1.0` |
+| [Codex Agent 模型适配 · dsh-codex-agent](https://github.com/linhay-dsh-community/dsh-codex-agent) | 把本机 Codex CLI（`codex app-server`）作为 DSH `LlmAdapter` 的 agent 调用层，以 DSH 的 system prompt/人设与工具/MCP 为唯一来源（dynamicTools 桥接回 DSH 工具）；可选真实 Codex 模型与推理强度。需本机已安装 Codex CLI。 | `0.1.1` |
 | [Dubias 降智检测 · dsh-dubias](https://github.com/linhay-dsh-community/dsh-dubias) | 用 Dubias 数字指纹评分已有回答，或检测 API 渠道的模型候选；命令列表使用带图标的「降智检测」（`/dubias`）。结果是参考库内的候选排序，不是身份证明。 | `0.1.0` |
 | [生图 · dsh-image-gen](https://github.com/linhay-dsh-community/dsh-image-gen) | 用 OpenAI GPT Image 或 Grok Imagine 在 DSH 会话中生成、编辑和预览图片。 | `0.2.2` |
 | [Codex 会话引用 · dsh-codex-session-reference](https://github.com/linhay-dsh-community/dsh-codex-session-reference) | 在当前 DSH 对话中用 `@` 引用本机 Codex 会话，不导入或修改原历史。 | `0.1.0` |
