@@ -236,13 +236,25 @@
         "en": "Use the local Codex CLI (codex app-server) as a DSH LlmAdapter agent execution layer while keeping DSH system prompts, persona and tools/MCP as the source of truth via dynamicTools bridged back to DSH tools. Exposes real Codex models and reasoning efforts. Requires the Codex CLI.",
         "zh": "把本机 Codex CLI（codex app-server）作为 DSH LlmAdapter 的 agent 调用层，同时以 DSH 的 system prompt/人设与工具/MCP 为唯一来源：通过 dynamicTools 把工具调用桥接回 DSH 工具执行；可选真实 Codex 模型与推理强度，需要本机已安装 Codex CLI。"
       },
-      "icon": "https://raw.githubusercontent.com/linhay-dsh-community/dsh-codex-agent/1c66ba6337c1a463de822d05686310c49fbeefd0/icon.svg",
+      "icon": "https://raw.githubusercontent.com/linhay-dsh-community/dsh-codex-agent/642461a02fa711858ef22d3c858e72142c045844/icon.svg",
       "author": "linhay-dsh-community",
       "homepage": "https://github.com/linhay-dsh-community/dsh-codex-agent#readme",
       "repository": {
         "url": "https://github.com/linhay-dsh-community/dsh-codex-agent"
       },
       "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1798345304,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/linhay-dsh-community/dsh-codex-agent",
+            "commit": "642461a02fa711858ef22d3c858e72142c045844"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.5 || ^0.4.0-rc.1"
+          }
+        },
         {
           "version": "0.1.1",
           "publishTimestamp": 1798344223,
