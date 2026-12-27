@@ -225,6 +225,37 @@
           }
         }
       ]
+    },
+    {
+      "name": "@linhey/dsh-codex-agent",
+      "title": {
+        "en": "Codex Agent adapter",
+        "zh": "Codex Agent 模型适配"
+      },
+      "description": {
+        "en": "Drive the local Codex CLI (codex app-server) from DSH as a standard LlmAdapter provider, exposing real Codex models and reasoning efforts. Requires the Codex CLI.",
+        "zh": "把本机 Codex CLI（codex app-server）作为 DSH 标准 LlmAdapter provider 驱动，可选真实 Codex 模型与推理强度；需要本机已安装 Codex CLI。"
+      },
+      "icon": "https://raw.githubusercontent.com/linhay-dsh-community/dsh-codex-agent/3978dae3e0ddae85bb35717fbd35f923976a7330/icon.svg",
+      "author": "linhay-dsh-community",
+      "homepage": "https://github.com/linhay-dsh-community/dsh-codex-agent#readme",
+      "repository": {
+        "url": "https://github.com/linhay-dsh-community/dsh-codex-agent"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798335628,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/linhay-dsh-community/dsh-codex-agent",
+            "commit": "3978dae3e0ddae85bb35717fbd35f923976a7330"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.5 || ^0.4.0-rc.1"
+          }
+        }
+      ]
     }
   ]
 }
