@@ -165,11 +165,23 @@
         "zh": "助手回合结束后预测下一条消息。Tab 只填入草稿、不发送；Esc 忽略。插件启用后预测默认开启，会将近期对话文本发给所选模型服务；可在设置 → 预测关闭。"
       },
       "author": "Amir Bazylkhanov",
-      "homepage": "https://www.npmjs.com/package/dsh-composer-prediction/v/0.7.8",
+      "homepage": "https://github.com/linhay-dsh-community/dsh-composer-prediction#readme",
       "repository": {
-        "url": "https://github.com/Amir-Bazylkhanov/dsh-composer-prediction"
+        "url": "https://github.com/linhay-dsh-community/dsh-composer-prediction"
       },
       "versions": [
+        {
+          "version": "0.7.10",
+          "publishTimestamp": 1798335493,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/linhay-dsh-community/dsh-composer-prediction",
+            "commit": "a3e416146cdb89509c438143a3f2344c81bf1cf1"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0-0 || ^0.3.0-rc.1 || ^0.4.0-rc.1"
+          }
+        },
         {
           "version": "0.7.8",
           "publishTimestamp": 1792670302,
@@ -193,7 +205,7 @@
         "en": "Score pasted numeric replies or check an API channel against Dubias language-model fingerprints. Rankings are closed-set evidence, not proof of identity.",
         "zh": "用 Dubias 数字指纹分析已有回答，或检测一个 API 渠道可能接入的模型。结果只是在参考库内的候选排序，不是身份证明。"
       },
-      "icon": "https://raw.githubusercontent.com/linhay-dsh-community/dsh-dubias/67be35554447dc1cdf795d5d192230558275d532/icon.svg",
+      "icon": "https://raw.githubusercontent.com/linhay-dsh-community/dsh-dubias/1f1b6436ff0d903d7fc77fedca4e3af692d60444/icon.svg",
       "author": "linhay-dsh-community",
       "homepage": "https://github.com/linhay-dsh-community/dsh-dubias#readme",
       "repository": {
@@ -202,14 +214,14 @@
       "versions": [
         {
           "version": "0.1.1",
-          "publishTimestamp": 1797571779,
+          "publishTimestamp": 1798335494,
           "source": {
             "type": "git",
             "url": "https://github.com/linhay-dsh-community/dsh-dubias",
-            "commit": "67be35554447dc1cdf795d5d192230558275d532"
+            "commit": "1f1b6436ff0d903d7fc77fedca4e3af692d60444"
           },
           "engines": {
-            "dsh": "^0.3.0-rc.3"
+            "dsh": "^0.3.0-rc.3 || ^0.4.0-rc.1"
           }
         },
         {
